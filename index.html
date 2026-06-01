@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Trabajo Interactiva: Regímenes Totalitarios y el Gobierno de Ubico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f7f5f0;
+            color: #2d2926;
+        }
+        
+        .header-title {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* Estilos de impresión optimizados */
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+                font-size: 11pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-only {
+                display: block !important;
+            }
+            .page-break {
+                page-break-inside: avoid;
+                margin-bottom: 2rem;
+            }
+            .print-mirror {
+                white-space: pre-wrap; 
+                word-wrap: break-word;
+                border: 1px solid #7f7f7f;
+                padding: 1rem;
+                border-radius: 4px;
+                min-height: 100px;
+                background-color: #ffffff;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            input, select, textarea {
+                border: none !important;
+                border-bottom: 1px solid #000000 !important;
+                border-radius: 0 !important;
+                padding-left: 0 !important;
+                background-color: transparent !important;
+            }
+            .shadow-sm, .shadow-md, .shadow-xl {
+                box-shadow: none !important;
+            }
+            .rounded-xl, .rounded-lg {
+                border-radius: 0 !important;
+                border: none !important;
+            }
+            .border-b {
+                border-b-width: 1px !important;
+                border-color: #000000 !important;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen p-3 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-xl overflow-hidden print:shadow-none border border-amber-900/10 print:border-none">
+        
+        <!-- Banner de Encabezado Histórico -->
+        <header class="bg-[#4a1c1c] text-[#fbf9f6] p-6 md:p-8 text-center print:bg-white print:text-black print:border-b-2 print:border-black">
+            <h1 class="header-title text-2xl md:text-3xl font-bold tracking-wide mb-2">Hoja de Trabajo Histórico</h1>
+            <p class="text-amber-200/80 font-light text-sm md:text-base print:text-gray-700">Regímenes Totalitarios de los Años 30 y la Dictadura de Jorge Ubico en Guatemala</p>
+        </header>
+
+        <!-- Datos Identificativos del Estudiante -->
+        <div class="p-6 border-b border-gray-200 bg-[#fdfcf7] print:bg-white print:border-b-2 print:border-black">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-amber-900/70 mb-1">Nombre Completo del Estudiante:</label>
+                    <input type="text" id="student-name" class="w-full p-2.5 bg-white border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent transition print:border-b print:border-t-0 print:border-l-0 print:border-r-0 print:rounded-none print:px-0" placeholder="Escribe tus nombres y apellidos">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-amber-900/70 mb-1">Grado / Sección:</label>
+                        <input type="text" id="student-grade" class="w-full p-2.5 bg-white border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent transition print:border-b print:border-t-0 print:border-l-0 print:border-r-0 print:rounded-none print:px-0" placeholder="Ej. 5to Bachillerato">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-amber-900/70 mb-1">Fecha:</label>
+                        <input type="date" id="student-date" class="w-full p-2.5 bg-white border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent transition print:border-b print:border-t-0 print:border-l-0 print:border-r-0 print:rounded-none print:px-0">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel de Instrucciones (Restringido a pantalla) -->
+        <div class="p-5 bg-amber-50/60 border-l-4 border-amber-700 no-print mx-6 mt-6 rounded-r-md">
+            <h2 class="text-sm font-bold text-amber-900 uppercase tracking-wider mb-1 flex items-center">
+                <svg class="w-4 h-4 mr-1.5 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Instrucciones Obligatorias
+            </h2>
+            <ul class="list-disc list-inside text-xs text-amber-950/80 space-y-1">
+                <li>Responde cada planteamiento con un análisis crítico, profundo y fundamentado.</li>
+                <li><strong>Función Anti-Plagio Activa:</strong> La opción de copiar y pegar está completamente deshabilitada. Redacta utilizando tus propias palabras.</li>
+                <li><strong>Diseño de Expansión Dinámica:</strong> El espacio de escritura se adaptará automáticamente a la extensión de tu texto para asegurar que el docente pueda leer tu respuesta completa al descargar el archivo.</li>
+                <li>Todos los campos y preguntas deben estar completados para habilitar la descarga del PDF.</li>
+            </ul>
+        </div>
+
+        <!-- Cuestionario Principal -->
+        <main class="p-6 md:p-8 space-y-8">
+            
+            <!-- Pregunta 1 -->
+            <div class="question-container page-break">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">1</span>
+                    ¿Qué orientación ideológica tenían los gobiernos de Italia, Alemania y la Unión Soviética en la década de los años treinta? ¿Se puede decir que eran democráticos? Explica.
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="3" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 2 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">2</span>
+                    ¿Qué características debe tener un gobierno para ser considerado una dictadura?
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="3" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 3 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">3</span>
+                    ¿Se puede justificar la decisión de Jorge Ubico de prolongar su permanencia en el poder? Explica tu postura.
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="3" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 4 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">4</span>
+                    El mundo, durante el gobierno de Ubico, ¿respetaba el sistema republicano y la alternancia en el poder? Explica tu respuesta contextualizando la época.
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="3" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 5 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">5</span>
+                    ¿Cómo se llaman las tres leyes que se aprobaron en 1933 y 1934 que cambiaron la situación en el área rural? ¿Por qué estas tres leyes fueron complementarias entre sí?
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="4" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 6 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">6</span>
+                    ¿Qué beneficios trajo a los peones rurales la condonación de sus deudas de origen colonial o histórico?
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="3" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 7 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">7</span>
+                    ¿Por qué fue publicada la Ley Contra la Vagancia? ¿Podría aplicarse una ley con ese espíritu restrictivo hoy en día? Explica tu respuesta.
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="4" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pregunta 8 -->
+            <div class="question-container page-break pt-2">
+                <h3 class="text-base font-semibold text-[#4a1c1c] mb-2 flex items-start">
+                    <span class="bg-[#4a1c1c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center mr-2 mt-0.5 shrink-0 print:bg-transparent print:text-black print:font-bold print:w-auto print:h-auto print:mr-1">8</span>
+                    ¿Cómo se logró ampliar la red vial de infraestructura vial en Guatemala durante este período dictatorial?
+                </h3>
+                <div class="relative">
+                    <textarea class="student-answer w-full p-3.5 bg-gray-50 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#4a1c1c] focus:border-transparent resize-none print:hidden transition-colors duration-200" rows="3" placeholder="Escribe tu análisis reflexivo aquí..."></textarea>
+                    <div class="print-mirror hidden print:block"></div>
+                    <p class="paste-warning text-xs font-semibold text-red-700 mt-1 absolute -bottom-5 left-0 opacity-0 pointer-events-none transition-opacity duration-300">
+                        ⚠️ Acción no permitida: Debes redactar la respuesta con tu propio análisis e ideas.
+                    </p>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Bloque de Envío y Errores (No se imprime) -->
+        <footer class="bg-gray-50 p-6 md:p-8 border-t border-gray-200 no-print rounded-b-xl">
+            
+            <!-- Banner de error por campos incompletos -->
+            <div id="error-banner" class="hidden mb-6 bg-red-50 border-l-4 border-red-600 p-4 rounded text-sm text-red-800 font-medium flex items-center">
+                <svg class="w-5 h-5 mr-2 shrink-0 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                <span>No se puede generar el reporte. Por favor, completa tus datos personales y responde a todas las preguntas planteadas.</span>
+            </div>
+
+            <!-- Guía de entrega rápida -->
+            <div class="bg-white border border-gray-200 p-5 rounded-lg shadow-sm mb-6 text-sm text-gray-700">
+                <h4 class="font-bold text-gray-900 mb-2 flex items-center text-base">
+                    <svg class="w-5 h-5 mr-2 text-amber-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    Pasos para generar tu entrega escolar:
+                </h4>
+                <ul class="list-decimal list-inside space-y-2 text-gray-600">
+                    <li>Verifica los datos identificativos de la sección superior.</li>
+                    <li>Presiona el botón inferior <strong>"Validar y Descargar Reporte PDF"</strong>.</li>
+                    <li>En la ventana del sistema, define el destino como <strong>"Guardar como PDF"</strong>.</li>
+                    <li>Guarda el archivo en tu computadora o dispositivo móvil y compártelo con tu docente por la vía establecida.</li>
+                </ul>
+            </div>
+
+            <!-- Botón de Ejecución -->
+            <div class="text-center">
+                <button onclick="validarYDescargar()" class="bg-[#4a1c1c] hover:bg-[#361414] text-white font-bold py-3.5 px-8 rounded-lg shadow-md hover:shadow-lg transform transition active:scale-95 text-base inline-flex items-center justify-center">
+                    <svg class="w-5 h-5 mr-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Validar y Descargar Reporte PDF
+                </button>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const answers = document.querySelectorAll('.student-answer');
+
+            answers.forEach(textarea => {
+                // 1. Bloqueo estricto de eventos de pegado y arrastre (Anti-Plagio)
+                textarea.addEventListener('paste', (e) => {
+                    e.preventDefault();
+                    lanzarAdvertencia(textarea);
+                });
+
+                textarea.addEventListener('drop', (e) => {
+                    e.preventDefault();
+                    lanzarAdvertencia(textarea);
+                });
+
+                // 2. Control de Altura Dinámica y Sincronización en Espejo para Impresión Completa
+                textarea.addEventListener('input', function() {
+                    // Ajuste dinámico visual en pantalla
+                    this.style.height = 'auto';
+                    this.style.height = this.scrollHeight + 'px';
+
+                    // Sincronizar el texto al contenedor espejo visible solo en modo impresión
+                    const mirror = this.parentElement.querySelector('.print-mirror');
+                    if (mirror) {
+                        mirror.textContent = this.value;
+                    }
+
+                    // Remover marcas de validación errónea si el estudiante ya escribió
+                    if (this.value.trim() !== '') {
+                        this.classList.remove('border-red-500', 'bg-red-50/50');
+                    }
+                });
+            });
+
+            // Quitar estilos de error de encabezados cuando se digite en ellos
+            ['student-name', 'student-grade', 'student-date'].forEach(id => {
+                document.getElementById(id).addEventListener('input', function() {
+                    if (this.value.trim() !== '') {
+                        this.classList.remove('border-red-500', 'bg-red-50/30');
+                    }
+                });
+            });
+        });
+
+        // Despliega el aviso flotante anti-copiado de forma estética
+        function lanzarAdvertencia(targetTextarea) {
+            const warning = targetTextarea.parentElement.querySelector('.paste-warning');
+            if (warning) {
+                warning.classList.remove('opacity-0', 'pointer-events-none');
+                setTimeout(() => {
+                    warning.classList.add('opacity-0', 'pointer-events-none');
+                }, 4000);
+            }
+        }
+
+        // Valida el estado completo del documento antes de abrir el cuadro de impresión
+        function validarYDescargar() {
+            const nameField = document.getElementById('student-name');
+            const gradeField = document.getElementById('student-grade');
+            const dateField = document.getElementById('student-date');
+            const answers = document.querySelectorAll('.student-answer');
+            const errorBanner = document.getElementById('error-banner');
+            
+            let esValido = true;
+
+            // Validar Campos de Identificación
+            if (!nameField.value.trim()) { nameField.classList.add('border-red-500', 'bg-red-50/30'); esValido = false; }
+            if (!gradeField.value.trim()) { gradeField.classList.add('border-red-500', 'bg-red-50/30'); esValido = false; }
+            if (!dateField.value.trim()) { dateField.classList.add('border-red-500', 'bg-red-50/30'); esValido = false; }
+
+            // Validar Respuestas Académicas
+            answers.forEach(ta => {
+                if (!ta.value.trim()) {
+                    ta.classList.add('border-red-500', 'bg-red-50/50');
+                    esValido = false;
+                }
+            });
+
+            if (!esValido) {
+                errorBanner.classList.remove('hidden');
+                errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            // Ocultar banner si todo es correcto y proceder
+            errorBanner.classList.add('hidden');
+            setTimeout(() => {
+                window.print();
+            }, 250);
+        }
+    </script>
+</body>
+</html>
